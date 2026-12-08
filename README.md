@@ -36,5 +36,29 @@ See the uploaded PDF portfolio for project details and workflow screenshots.
 - Improve error handling and reliability
 - Expand automation capabilities
 
+- ## 📸 Project Screenshots
+
+### Complete n8n Workflow
+![n8n Workflow](screenshots/Screenshot%202026-12-03%20213907.png)
+
+### Workflow Screenshot 2
+![Workflow](screenshots/Screenshot%202026-12-03%20214021.png)
+
+### Workflow Screenshot 3
+![Workflow](screenshots/Screenshot%202026-12-03%20214042.png)
+
+### Workflow Screenshot 4
+![Workflow](screenshots/Screenshot%202026-12-03%20224409.png)
+
+### Workflow Screenshot 5
+![Workflow](screenshots/Screenshot%202026-12-03%20231042.png)
+
+### Additional Project Screenshots
+![Project Screenshot](screenshots/Screenshot%202026-12-08%20143027.png)
+
+![Project Screenshot](screenshots/Screenshot%202026-12-08%20143147.png)
+
+![Project Screenshot](screenshots/Screenshot%202026-12-08%20143224.png)
+
 ---
 **Built by Lakshy | Learning by Building**
